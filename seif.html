@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transparen login form</title>
+    
+  
+</head>
+<style>
+    body{
+     background: url('../bg.jpg');
+     background-size: cover;
+     background-position: center;
+     background-repeat: no-repeat;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    height: 500px;
+    width: 400;
+    border: 1px solid black;
+    align-items: center;
+    margin: auto;
+    margin-top: 50px;
+    margin-right: 525px;
+    margin-left: 525px;
+    background-color: rgba(0, 0, 0,0.5);
+    box-shadow: inset -5px -5px  rgb(0,0,0,5);
+    border-radius: 25px;
+}
+.form h1{
+    color: aliceblue;
+    font-size: 2rem;
+    border-bottom: 4px solid rgb(255,255,255,5);
+    margin: 50px;
+}
+
+.box{
+    padding: 12px;
+    margin: 20px;
+    width: 65%;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    background-color: rgb(0,0,0,5);
+    box-shadow: inset -3px -3px rgba(0, o, 0,0.5);
+    color: aliceblue;
+    font-size: 1rem;
+}
+
+#send{
+    padding: 10px 20px ;
+    margin-top: 50px;
+    width: 65%;
+    background-color: rgb(0,0,0,5);
+    box-shadow:inset -3px -3px rgb(0,0,0,5);
+    color: aliceblue;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    font-size: 1rem;
+}
+#submit:hover{
+    cursor: pointer;
+    background-color: rgb(255,255,255,0,1);
+    color: aliceblue;
+}
+::placeholder{
+    color: aliceblue;
+}
+</style>
+<body>
+   <form action="" class="form">
+    <h1>LOGIN</h1>
+    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-file-person-fill" viewBox="0 0 16 16">
+  <path d="M12 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2m-1 7a3 3 0 1 1-6 0 3 3 0 0 1 6 0m-3 4c2.623 0 4.146.826 5 1.755V14a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-1.245C3.854 11.825 5.377 11 8 11"/>
+</svg>
+    <input type="email" name="email" class="box" placeholder="Enter your email">
+   
+    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-unlock2-fill" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M8 0c1.07 0 2.041.42 2.759 1.104l.14.14.062.08a.5.5 0 0 1-.71.675l-.076-.066-.216-.205A3 3 0 0 0 5 4v2h6.5A2.5 2.5 0 0 1 14 8.5v5a2.5 2.5 0 0 1-2.5 2.5h-7A2.5 2.5 0 0 1 2 13.5v-5a2.5 2.5 0 0 1 2-2.45V4a4 4 0 0 1 4-4"/>
+</svg>
+    <input type="password" name="password" class="box" placeholder="Enter password">
+   
+   <a href="http://facebook.com/seif.wael.786901">seif wael</a>
+   <br>
+  
+   
+    <input type="submit" value="LOGIN" id="send">
+    <a href="login">forget password</a>
+    
+   </form> 
+    
+  </body>
+
+</html>
